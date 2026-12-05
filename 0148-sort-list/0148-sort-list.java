@@ -11,19 +11,19 @@
 
 class Solution {
     public ListNode sortList(ListNode head) {
-        ArrayList<Integer> arr = new ArrayList<>();
-        ListNode temp = head;
-        while (temp != null) {
-            arr.add(temp.val);
-            temp = temp.next;
+        ArrayList<Integer> values = new ArrayList<>();
+        ListNode current = head;
+        while (current != null) {
+            values.add(current.val);
+            current = current.next;
         }
-        Collections.sort(arr);
-        int i = 0;
-        ListNode temp1 = head;
-        while (temp1 != null) {
-            temp1.val = arr.get(i);
-            i++;
-            temp1 = temp1.next;
+        Collections.sort(values);
+        current = head;
+        int index = 0;
+        while (current != null) {
+            current.val = values.get(index);
+            index++;
+            current = current.next;
         }
         return head;
     }
