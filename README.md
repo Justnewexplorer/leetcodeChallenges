@@ -107,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/Justnewexplorer/leetcodeChallenges/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/Justnewexplorer/leetcodeChallenges/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Justnewexplorer/leetcodeChallenges/tree/master/0142-linked-list-cycle-ii) |
+| [0148-sort-list](https://github.com/Justnewexplorer/leetcodeChallenges/tree/master/0148-sort-list) |
 | [0151-reverse-words-in-a-string](https://github.com/Justnewexplorer/leetcodeChallenges/tree/master/0151-reverse-words-in-a-string) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Justnewexplorer/leetcodeChallenges/tree/master/0160-intersection-of-two-linked-lists) |
 | [0234-palindrome-linked-list](https://github.com/Justnewexplorer/leetcodeChallenges/tree/master/0234-palindrome-linked-list) |
@@ -124,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/Justnewexplorer/leetcodeChallenges/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/Justnewexplorer/leetcodeChallenges/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Justnewexplorer/leetcodeChallenges/tree/master/0088-merge-sorted-array) |
+| [0148-sort-list](https://github.com/Justnewexplorer/leetcodeChallenges/tree/master/0148-sort-list) |
 | [0451-sort-characters-by-frequency](https://github.com/Justnewexplorer/leetcodeChallenges/tree/master/0451-sort-characters-by-frequency) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Justnewexplorer/leetcodeChallenges/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Justnewexplorer/leetcodeChallenges/tree/master/0628-maximum-product-of-three-numbers) |
@@ -268,6 +270,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Justnewexplorer/leetcodeChallenges/tree/master/0004-median-of-two-sorted-arrays) |
 | [0023-merge-k-sorted-lists](https://github.com/Justnewexplorer/leetcodeChallenges/tree/master/0023-merge-k-sorted-lists) |
+| [0148-sort-list](https://github.com/Justnewexplorer/leetcodeChallenges/tree/master/0148-sort-list) |
 | [0493-reverse-pairs](https://github.com/Justnewexplorer/leetcodeChallenges/tree/master/0493-reverse-pairs) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Justnewexplorer/leetcodeChallenges/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Justnewexplorer/leetcodeChallenges/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -292,6 +295,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Justnewexplorer/leetcodeChallenges/tree/master/0023-merge-k-sorted-lists) |
+| [0148-sort-list](https://github.com/Justnewexplorer/leetcodeChallenges/tree/master/0148-sort-list) |
 | [0493-reverse-pairs](https://github.com/Justnewexplorer/leetcodeChallenges/tree/master/0493-reverse-pairs) |
 ## Ordered Set
 |  |
@@ -515,6 +519,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Justnewexplorer/leetcodeChallenges/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0141-linked-list-cycle](https://github.com/Justnewexplorer/leetcodeChallenges/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Justnewexplorer/leetcodeChallenges/tree/master/0142-linked-list-cycle-ii) |
+| [0148-sort-list](https://github.com/Justnewexplorer/leetcodeChallenges/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Justnewexplorer/leetcodeChallenges/tree/master/0160-intersection-of-two-linked-lists) |
 | [0203-remove-linked-list-elements](https://github.com/Justnewexplorer/leetcodeChallenges/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/Justnewexplorer/leetcodeChallenges/tree/master/0206-reverse-linked-list) |
